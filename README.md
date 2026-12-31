@@ -8,7 +8,7 @@
   <a href="https://github.com/ataahmed989/FirePlayer-Desktop-Releases/releases/latest/download/FirePlayer-Mac-Intel.zip"><img src="buttons/download-mac-intel.svg" width="400" alt="Download for older Macs with an Intel processor (beta)"></a>
 </p>
 
-The buttons always download the newest version, now 1.0.3. How to go on: [on Windows](#install-it-on-windows), [on a Mac](#install-it-on-a-mac).
+The buttons always download the newest version, now 1.0.4. How to go on: [on Windows](#install-it-on-windows), [on a Mac](#install-it-on-a-mac).
 
 > [!WARNING]
 > **The Mac version is a beta that nobody has tried on a Mac yet.** It may not open, or not play. If something doesn't work, tell the person who sent you here what you saw.
